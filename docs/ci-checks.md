@@ -17,11 +17,11 @@ Its final job, **All security checks passed**, fails if any check failed, was ca
 - **CodeQL** (`codeql.yml`): JavaScript, on the public repository.
 - **WordPress** (`wordpress-checks.yml`):
   - WordPress Plugin Check: general, security, performance and accessibility. The `plugin_repo` category is left out, because the plugin is self-hosted.
-  - WordPress Playground smoke test on PHP 7.4 and 8.4. It activates the plugin and creates sample links. It also checks the 66 books and the importer, then loads the list page and every wp-admin menu page. A PHP error, warning, notice or deprecation from this plugin fails it.
+  - WordPress Playground smoke test on PHP 8.4. It activates the plugin and creates sample links. It also checks the 66 books and the importer, then loads the list page and every wp-admin menu page. A PHP error, warning, notice or deprecation from this plugin fails it.
 
 ## CI
 
-`ci.yml` runs PHP lint, `tests/run.php` and the JavaScript syntax check on PHP 7.4 and 8.4, and builds a trial release ZIP. The ZIP build needs Node 24 and `npm ci --ignore-scripts`: it minifies the packaged scripts and styles with SWC and lightningcss, and fails if that fails.
+`ci.yml` runs PHP lint, `tests/run.php` and the JavaScript syntax check on PHP 8.4, and builds a trial release ZIP. The ZIP build needs Node 24 and `npm ci --ignore-scripts`: it minifies the packaged scripts and styles with SWC and lightningcss, and fails if that fails.
 
 ## Links
 

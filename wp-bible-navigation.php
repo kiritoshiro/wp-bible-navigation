@@ -5,7 +5,7 @@
  * Description: Bible study videos, audio and articles listed by Bible book, with counts.
  * Version: 0.1.2
  * Requires at least: 6.4
- * Requires PHP: 7.4
+ * Requires PHP: 8.4
  * Author: Adventistai
  * License: GPL-3.0-or-later
  * Update URI: https://github.com/kiritoshiro/wp-bible-navigation
